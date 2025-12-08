@@ -22,9 +22,13 @@
   <circle class="dot-yellow" cx="38" cy="18" r="6"/>
   <circle class="dot-green" cx="58" cy="18" r="6"/>
 
-  <!-- imagen (tu Rem) -->
+  <!-- imagen (Rem) -->
   <g transform="translate(30,56)">
-    <image href="https://www.klipartz.com/es/sticker-png-qcaph" x="0" y="0" width="190" height="190" preserveAspectRatio="xMidYMid meet" />
+    <image 
+      href="https://raw.githubusercontent.com/PedroCB192/PedroCB192/main/assets/rem.png" 
+      x="0" y="0" width="190" height="190" 
+      preserveAspectRatio="xMidYMid meet"
+    />
   </g>
 
   <!-- contenido tipo neofetch -->
@@ -36,7 +40,7 @@
     <text class="mono" x="0" y="116">• Intereses        : Sistemas, Redes, Anime</text>
     <text class="mono" x="0" y="146">• Proyectos        : Scripts, Configs, Códigos</text>
     <text class="mono" x="0" y="176">• Aprendiendo      : Japonés, Low-level, Ciberseg.</text>
-    <text class="mono" x="0" y="206">• Contacto         : github.com/pedrocb</text>
+    <text class="mono" x="0" y="206">• Contacto         : github.com/PedroCB192</text>
 
     <g transform="translate(0,235)">
       <rect x="0" y="0" rx="6" width="380" height="36" fill="#091225"/>
